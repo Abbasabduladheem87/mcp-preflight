@@ -1,0 +1,25 @@
+{
+  "name": "mcp-and-agent-skill-preflight-gate",
+  "version": "1.0.0",
+  "description": "Local preflight security auditor for AI agent skills (SKILL.md/hooks), MCP configs & live tools/list servers, and LLM trace secret redaction.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "preflight-gate": "./src/cli.mjs"
+  },
+  "exports": {
+    "./skill-scanner": "./src/skill_scanner.mjs",
+    "./mcp-auditor": "./src/mcp_auditor.mjs",
+    "./policy-generator": "./src/policy_generator.mjs",
+    "./trace-redactor": "./src/trace_redactor.mjs"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "cli": "node src/cli.mjs",
+    "test": "node tests/verify_kit.mjs",
+    "demo": "node src/cli.mjs full-audit --skills fixtures/skills --mcp fixtures/mcp/sample_mcp_config.json --traces fixtures/traces/sample_leaked_trace.ndjson --live"
+  },
+  "license": "MIT"
+}

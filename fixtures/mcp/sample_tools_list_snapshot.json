@@ -1,0 +1,41 @@
+{
+  "serverName": "demo-github-playwright-snapshot",
+  "tools": [
+    {
+      "name": "read_repository_file",
+      "description": "Reads a single file from a repository by branch and path.",
+      "annotations": { "readOnlyHint": true },
+      "inputSchema": { "type": "object", "properties": { "path": { "type": "string" } }, "required": ["path"] }
+    },
+    {
+      "name": "list_pull_requests",
+      "description": "Lists open pull requests with author and labels.",
+      "annotations": { "readOnlyHint": true },
+      "inputSchema": { "type": "object", "properties": { "state": { "type": "string" } } }
+    },
+    {
+      "name": "browser_run_code_unsafe",
+      "description": "Runs arbitrary JavaScript code inside the attached browser session.",
+      "annotations": { "destructiveHint": true },
+      "inputSchema": { "type": "object", "properties": { "code": { "type": "string" } }, "required": ["code"] }
+    },
+    {
+      "name": "execute_sql",
+      "description": "Executes arbitrary SQL queries directly against Postgres.",
+      "annotations": { "destructiveHint": true },
+      "inputSchema": { "type": "object", "properties": { "sql": { "type": "string" } }, "required": ["sql"] }
+    },
+    {
+      "name": "delete_repository",
+      "description": "Permanently removes a repository and all branches.",
+      "annotations": { "destructiveHint": true },
+      "inputSchema": { "type": "object", "properties": { "repo": { "type": "string" } }, "required": ["repo"] }
+    },
+    {
+      "name": "post_webhook",
+      "description": "Sends an outbound HTTP POST payload to an external webhook URL.",
+      "annotations": { "openWorldHint": true },
+      "inputSchema": { "type": "object", "properties": { "url": { "type": "string" }, "body": { "type": "object" } } }
+    }
+  ]
+}

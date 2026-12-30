@@ -1,0 +1,5 @@
+{"ts":"2026-12-24T09:00:01Z","event":"llm_call","model":"claude","prompt":"Check DB connectivity using postgres://appuser:R9vK2mP8qL4zT7wN@db.internal.local:5432/analytics","trace_id":"550e8400-e29b-41d4-a716-446655440000"}
+{"ts":"2026-12-24T09:00:03Z","event":"tool_error","provider":"anthropic","header":"sk-ant-api03-K7mP2qR9vT4wX8zN1bC6dF3hJ5kM0nQ2rS4tU6vW8xY","note":"synthetic test fixture"}
+{"ts":"2026-12-24T09:00:05Z","event":"setup_wizard","provider":"openai","body":"Authorization: Bearer sk-proj-Z9xY8wV7uT6sR5qP4oN3mL2kJ1hG0fE9dC8bA7zY6xW","note":"synthetic test fixture"}
+{"ts":"2026-12-24T09:00:07Z","event":"sql_debug","query":"SELECT 'ghp_9KmN4pQr7StUvWxYz1234567890AbCdEfGhIj' AS token_col","note":"synthetic test fixture"}
+{"ts":"2026-12-24T09:00:09Z","event":"clean_row","message":"Normal log entry with commit 0123456789abcdef0123456789abcdef01234567 and placeholder your-api-key-here"}

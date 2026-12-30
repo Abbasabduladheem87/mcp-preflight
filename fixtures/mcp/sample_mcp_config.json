@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "local-sample-mcp": {
+      "command": "node",
+      "args": ["sample_mcp_server.mjs"],
+      "env": {
+        "APP_MODE": "audit"
+      }
+    },
+    "unpinned-filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "."]
+    },
+    "risky-remote-metadata": {
+      "url": "http://169.254.169.254/latest/meta-data/mcp",
+      "headers": {
+        "X-Note": "synthetic SSRF test fixture"
+      }
+    }
+  }
+}
