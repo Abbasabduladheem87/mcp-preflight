@@ -4,6 +4,8 @@ A local, zero-dependency Node.js (`>= 20`) security auditor for **AI agent skill
 
 Runs **100% locally** on Windows, macOS, and Linux. Zero external npm packages required — unzip and run immediately.
 
+**Video walkthrough:** [Lock Down AI Agent Skills & MCP Servers Before They Leak Your Keys](https://www.youtube.com/watch?v=idy2XHZ7ggc)
+
 ## Read this before scanning
 
 Start with a static scan. A passing result means the current rules did not find a blocking indicator; it does not certify that a skill, server, or trace is safe. `--live` can execute the configured stdio server or contact a configured HTTP endpoint. Use it only with trusted configurations or inside an isolated environment you control. A reduced environment is not a sandbox. Review generated policies and redacted files before sharing or relying on them. The bundled attack-pattern fixtures are test data, not scripts to run.
